@@ -1,0 +1,10 @@
+{
+  "name": "wandr",
+  "private": true,
+  "scripts": {
+    "api": "npm start --prefix server",
+    "app": "npm run web --prefix mobile",
+    "flutter": "cd mobile_flutter && flutter run -d macos",
+    "test": "npm test --prefix server"
+  }
+}
